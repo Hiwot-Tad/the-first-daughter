@@ -1,0 +1,316 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/schema/storyboard.schema.json",
+  "title": "FilmStoryboard",
+  "description": "Contract between all pipeline stages for The First Daughter short film.",
+  "type": "object",
+  "required": [
+    "title",
+    "logline",
+    "language",
+    "duration_target_sec",
+    "aspect_ratios",
+    "style",
+    "character",
+    "music",
+    "end_card",
+    "shots"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "logline": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "description": "BCP-47 language tag for narration (e.g. en, am)."
+    },
+    "subtitle_language": {
+      "type": "string",
+      "default": "en"
+    },
+    "duration_target_sec": {
+      "type": "object",
+      "required": [
+        "min",
+        "max"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 90
+        },
+        "max": {
+          "type": "number",
+          "minimum": 60,
+          "maximum": 90
+        }
+      }
+    },
+    "aspect_ratios": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "9:16",
+          "16:9"
+        ]
+      }
+    },
+    "style": {
+      "type": "object",
+      "required": [
+        "block",
+        "negative_prompt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "block": {
+          "type": "string",
+          "description": "Fixed style text appended to every image prompt."
+        },
+        "negative_prompt": {
+          "type": "string"
+        },
+        "palette": {
+          "type": "string"
+        },
+        "medium": {
+          "type": "string"
+        }
+      }
+    },
+    "character": {
+      "type": "object",
+      "required": [
+        "name",
+        "description",
+        "reference_sheet"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "age_arc": {
+          "type": "string"
+        },
+        "reference_sheet": {
+          "type": "string"
+        },
+        "golden_reference": {
+          "type": "string"
+        }
+      }
+    },
+    "music": {
+      "type": "object",
+      "required": [
+        "cues",
+        "selected_candidate"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "selected_candidate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "bpm": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "key": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "caption": {
+          "type": "string"
+        },
+        "instrumental": {
+          "type": "boolean",
+          "default": true
+        },
+        "cues": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "start_sec",
+              "end_sec",
+              "intent"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "start_sec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "end_sec": {
+                "type": "number",
+                "minimum": 0
+              },
+              "intent": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "end_card": {
+      "type": "object",
+      "required": [
+        "text",
+        "duration_sec"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "text": {
+          "type": "string"
+        },
+        "duration_sec": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 5
+        },
+        "subtitle": {
+          "type": "string"
+        }
+      }
+    },
+    "tts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "voice": {
+          "type": "string"
+        },
+        "style": {
+          "type": "string"
+        },
+        "model": {
+          "type": "string"
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 12,
+      "items": {
+        "$ref": "#/$defs/shot"
+      }
+    }
+  },
+  "$defs": {
+    "shot": {
+      "type": "object",
+      "required": [
+        "id",
+        "duration_sec",
+        "reason",
+        "narration",
+        "image_prompt",
+        "motion_prompt"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^shot_\\d{2}$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "duration_sec": {
+          "type": "number",
+          "minimum": 3,
+          "maximum": 16
+        },
+        "reason": {
+          "type": "string",
+          "description": "Why this shot exists in the film."
+        },
+        "shot_size": {
+          "type": "string",
+          "enum": [
+            "extreme_wide",
+            "wide",
+            "medium",
+            "medium_close_up",
+            "close_up",
+            "extreme_close_up",
+            "insert"
+          ]
+        },
+        "narration": {
+          "type": "string"
+        },
+        "narration_en_subtitle": {
+          "type": "string"
+        },
+        "image_prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "motion_prompt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reference_image": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "seed": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fallback": {
+          "type": "string",
+          "enum": [
+            "ken_burns",
+            "hold_still",
+            "skip"
+          ],
+          "default": "ken_burns"
+        },
+        "camera": {
+          "type": "string"
+        },
+        "music_intensity": {
+          "type": "string",
+          "enum": [
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      }
+    }
+  }
+}

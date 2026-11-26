@@ -1,0 +1,232 @@
+{
+  "title": "The First Daughter",
+  "logline": "A first daughter leaves school to lift her family, builds a business, returns to her education, and finds a future where she can dream too.",
+  "language": "am",
+  "subtitle_language": "en",
+  "duration_target_sec": {
+    "min": 60,
+    "max": 90
+  },
+  "aspect_ratios": [
+    "9:16",
+    "16:9"
+  ],
+  "style": {
+    "block": "warm cinematic illustration, soft golden hour light, gentle film grain, earthy ochre and soft teal palette, emotional but hopeful, consistent character design, centered subject, no text, no watermark, no logos",
+    "negative_prompt": "text, letters, watermark, logo, deformed hands, extra fingers, blurry face, horror, gore, photoreal celebrity likeness",
+    "palette": "ochre, warm amber, soft teal, cream",
+    "medium": "painterly cinematic still"
+  },
+  "character": {
+    "name": "Selam",
+    "description": "Ethiopian young woman, warm brown skin, dark hair often in a simple bun or braids, kind determined eyes, modest everyday clothes that grow slightly more composed as the story progresses",
+    "age_arc": "late teens at the start, mid-twenties by graduation",
+    "reference_sheet": "outputs/references/character_sheet.png",
+    "golden_reference": "outputs/references/golden_reference.png"
+  },
+  "music": {
+    "selected_candidate": null,
+    "bpm": 78,
+    "key": "G major",
+    "caption": "gentle instrumental underscore, soft piano and warm strings, hopeful Ethiopian-inspired melody without lyrics, intimate and resilient, room for narration",
+    "instrumental": true,
+    "cues": [
+      {
+        "id": "cue_open",
+        "start_sec": 0,
+        "end_sec": 20,
+        "intent": "Quiet, intimate family warmth with a hint of weight."
+      },
+      {
+        "id": "cue_struggle",
+        "start_sec": 20,
+        "end_sec": 45,
+        "intent": "Sparse texture under sacrifice and early business struggle."
+      },
+      {
+        "id": "cue_rise",
+        "start_sec": 45,
+        "end_sec": 75,
+        "intent": "Melody returns as business grows and she reclaims education."
+      },
+      {
+        "id": "cue_resolve",
+        "start_sec": 75,
+        "end_sec": 90,
+        "intent": "Full, warm resolution — pride without triumphalism."
+      }
+    ]
+  },
+  "end_card": {
+    "text": "Made with AI",
+    "subtitle": "The First Daughter",
+    "duration_sec": 3
+  },
+  "tts": {
+    "voice": "Amharic checkpoint default",
+    "style": "Default model prosody",
+    "model": "mms-tts-amh"
+  },
+  "shots": [
+    {
+      "id": "shot_01",
+      "title": "First daughter",
+      "duration_sec": 5,
+      "reason": "Establish identity: she is the first daughter in a family of five.",
+      "shot_size": "medium",
+      "narration": "በአምስት ሰው ቤተሰባችን ውስጥ የመጀመሪያዋ ሴት ልጅ ነበርኩ።",
+      "narration_en_subtitle": "I was the first daughter of a family of five.",
+      "image_prompt": "Young Ethiopian woman standing with four family members in a modest home doorway at soft morning light, affectionate but quiet, centered composition",
+      "motion_prompt": "gentle camera push-in, soft breeze in curtain, subtle smile, locked gentle motion",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 101,
+      "fallback": "ken_burns",
+      "camera": "slow push-in",
+      "music_intensity": "low"
+    },
+    {
+      "id": "shot_02",
+      "title": "Love as giving",
+      "duration_sec": 9,
+      "reason": "State the theme: love sometimes means giving up what you want.",
+      "shot_size": "close_up",
+      "narration": "ሳድግ፣ ፍቅር አንዳንድ ጊዜ የምትወዷቸው ሰዎች የሚያስፈልጋቸውን እንዲያገኙ አናንተ የምትፈልጉትን መተው ማለት እንደሆነ ተማርኩ።",
+      "narration_en_subtitle": "Love sometimes means giving up what you want so others can have what they need.",
+      "image_prompt": "Close-up of the same young woman placing a schoolbook into a drawer while looking toward a younger sibling sleeping nearby, warm lamplight, tender sacrifice",
+      "motion_prompt": "slow tilt down from face to hands closing the book, calm breathing",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 102,
+      "fallback": "ken_burns",
+      "camera": "slow tilt",
+      "music_intensity": "low"
+    },
+    {
+      "id": "shot_03",
+      "title": "Leaving school",
+      "duration_sec": 8,
+      "reason": "Show the hard choice: she stops studying and starts working.",
+      "shot_size": "wide",
+      "narration": "ቤተሰባችን በገንዘብ ችግር ውስጥ ሲወድቅ፣ ወንድሞቼና እህቶቼ ትምህርታቸውን እንዲቀጥሉ እኔ ትምህርቴን ትቼ መሥራት ጀመርኩ።",
+      "narration_en_subtitle": "When money became scarce, I left school and started working so my siblings could keep learning.",
+      "image_prompt": "Wide shot of the young woman walking away from a school gate toward a busy street, empty bag over shoulder, determined posture, soft dusty light",
+      "motion_prompt": "she walks slowly away from camera, slight handheld feel, dust motes in light",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 103,
+      "fallback": "ken_burns",
+      "camera": "follow gently",
+      "music_intensity": "medium"
+    },
+    {
+      "id": "shot_04",
+      "title": "Watching them go",
+      "duration_sec": 10,
+      "reason": "Emotional core: she smiles for them while wondering about her own dreams.",
+      "shot_size": "medium_close_up",
+      "narration": "ወንድሞቼና እህቶቼ ንጹህ ልብሳቸውን ለብሰው ወደ ትምህርት ቤት ሲሄዱ አይቼ እስቅ ነበር። በውስጤ ግን፣ የራሴ ህልሞች አንድ ቀን ይፈጸሙ ይሆን? ብዬ እጠይቅ ነበር።",
+      "narration_en_subtitle": "I watched them go to school and smiled. Inside, I wondered about my own dreams.",
+      "image_prompt": "Medium close-up of the young woman at a window watching two younger siblings walk to school with backpacks, soft smile with watery eyes, morning light",
+      "motion_prompt": "slow pan following the children in the distance, then settle on her face",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 104,
+      "fallback": "ken_burns",
+      "camera": "slow pan then hold",
+      "music_intensity": "medium"
+    },
+    {
+      "id": "shot_05",
+      "title": "Small business",
+      "duration_sec": 10,
+      "reason": "Turning point: she starts a small business despite wanting to quit.",
+      "shot_size": "medium",
+      "narration": "ከዚያ ትንሽ ንግድ ጀመርኩ። አንዳንድ ቀናት ተስፋ ቆርጬ ልተወው እስከምፈልግ ድረስ እደክም ነበር። ግን ለቤተሰቤ የተሻለ ሕይወት ሊኖር እንደሚችል ስላመንኩ ቀጠልኩ።",
+      "narration_en_subtitle": "I started a small business. Some days I wanted to give up. I kept going.",
+      "image_prompt": "The same woman arranging goods on a small wooden market stall at dusk, counting coins, tired but focused, warm lantern light",
+      "motion_prompt": "hands carefully arrange products, soft wind, gentle camera orbit a few degrees",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 105,
+      "fallback": "ken_burns",
+      "camera": "gentle orbit",
+      "music_intensity": "medium"
+    },
+    {
+      "id": "shot_06",
+      "title": "First employee",
+      "duration_sec": 9,
+      "reason": "First proof of growth: she hires someone and glimpses a new future.",
+      "shot_size": "medium",
+      "narration": "ቀስ በቀስ ንግዴ እያደገ ሄደ። የመጀመሪያ ሰራተኛዬን ቀጠርኩ። በዚያ ቅጽበት፣ ቀድሞ በህልሜ ብቻ የማየው የወደፊት ሕይወት እውን ሊሆን እንደሚችል ተሰማኝ።",
+      "narration_en_subtitle": "The business grew. I hired my first employee, and saw a future I had only dreamed about.",
+      "image_prompt": "Small shop interior, the woman shaking hands with her first employee beside shelves of goods, hopeful expressions, brighter daylight",
+      "motion_prompt": "subtle push-in on handshake, soft smile, static background",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 106,
+      "fallback": "ken_burns",
+      "camera": "slow push-in",
+      "music_intensity": "medium"
+    },
+    {
+      "id": "shot_07",
+      "title": "Distance learning",
+      "duration_sec": 6,
+      "reason": "She reclaims education through late-night study.",
+      "shot_size": "close_up",
+      "narration": "ግን ህልሜን አልረሳሁም። በርቀት ትምህርት ትምህርቴን ቀጠልኩ፤ የምችለውን ያህል ጊዜ እየተጠቀምኩ አጠናሁ።",
+      "narration_en_subtitle": "I returned to my education through distance learning, studying whenever I could.",
+      "image_prompt": "Night study scene: the woman at a small desk with open textbooks and a laptop glow, coffee cup, determination in her eyes, quiet room",
+      "motion_prompt": "flicker of desk lamp, she turns a page slowly, camera locked-off with tiny ken burns feel",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 107,
+      "fallback": "ken_burns",
+      "camera": "locked-off",
+      "music_intensity": "low"
+    },
+    {
+      "id": "shot_08",
+      "title": "Graduation",
+      "duration_sec": 5,
+      "reason": "Payoff of persistence: she graduates.",
+      "shot_size": "medium",
+      "narration": "በመጨረሻም፣ በትጋትና በትዕግሥት ተመረቅኩ።",
+      "narration_en_subtitle": "And one day, I graduated.",
+      "image_prompt": "Graduation day: the same woman in a simple graduation gown holding a certificate, proud quiet smile, soft outdoor light, family blurred warmly in background",
+      "motion_prompt": "slow push-in on her face, certificate held steady, gentle wind on gown",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 108,
+      "fallback": "ken_burns",
+      "camera": "slow push-in",
+      "music_intensity": "high"
+    },
+    {
+      "id": "shot_09",
+      "title": "Better life",
+      "duration_sec": 10,
+      "reason": "Show the outcome for the whole family, including her.",
+      "shot_size": "wide",
+      "narration": "ዛሬ ቤተሰቤ የተሻለ ሕይወት እየኖረ ነው። ወንድሞቼና እህቶቼ የተሻሉ እድሎች አግኝተዋል፤ እኔም በራሴ ጥረት የራሴን ነገር መገንባት ችያለሁ። የሆንኩትን ሰው እኮራለሁ።",
+      "narration_en_subtitle": "Today my family has a better life. I built something of my own. I am proud of the woman I became.",
+      "image_prompt": "Wide hopeful tableau: the woman with siblings and family outside a brighter home or small shop, warm late-afternoon light, sense of shared future",
+      "motion_prompt": "slow crane-like rise feeling via gentle zoom out, family standing together",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 109,
+      "fallback": "ken_burns",
+      "camera": "slow zoom out",
+      "music_intensity": "high"
+    },
+    {
+      "id": "shot_10",
+      "title": "Part of the future",
+      "duration_sec": 15,
+      "reason": "Close the theme: sacrifice was not forever; she belongs in the future too.",
+      "shot_size": "close_up",
+      "narration": "የመጀመሪያዋ ሴት ልጅ መሆኔ ሕልሜን ለዘላለም መተው ነበረብኝ ማለት አልነበረም። ሁላችንም ማለም የምንችልበትን ወደፊት ለመገንባት ድፍረት ነበረኝ። በዚህ ጊዜ፣ እኔም የዚያ ወደፊት አካል ነበርኩ።",
+      "narration_en_subtitle": "Because being the first daughter did not mean I had to sacrifice my dreams forever. It meant I had the courage to build a future where all of us could dream. And this time, I was part of that future too.",
+      "image_prompt": "Close-up portrait of the woman looking toward sunrise light, calm pride, soft bokeh of her shop or home behind her, hopeful ending frame",
+      "motion_prompt": "very slow push-in, soft light bloom, hold on her eyes then fade toward end card",
+      "reference_image": "outputs/references/golden_reference.png",
+      "seed": 110,
+      "fallback": "ken_burns",
+      "camera": "slow push-in",
+      "music_intensity": "high"
+    }
+  ]
+}

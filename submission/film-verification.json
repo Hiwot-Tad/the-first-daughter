@@ -1,0 +1,78 @@
+{
+  "target_duration_sec": 90,
+  "narration": [
+    {
+      "shot": "shot_01",
+      "raw_sec": 4.656,
+      "rms": 0.098
+    },
+    {
+      "shot": "shot_02",
+      "raw_sec": 11.776,
+      "rms": 0.098
+    },
+    {
+      "shot": "shot_03",
+      "raw_sec": 10.24,
+      "rms": 0.0856
+    },
+    {
+      "shot": "shot_04",
+      "raw_sec": 13.76,
+      "rms": 0.1041
+    },
+    {
+      "shot": "shot_05",
+      "raw_sec": 14.32,
+      "rms": 0.0941
+    },
+    {
+      "shot": "shot_06",
+      "raw_sec": 12.752,
+      "rms": 0.1055
+    },
+    {
+      "shot": "shot_07",
+      "raw_sec": 7.808,
+      "rms": 0.1111
+    },
+    {
+      "shot": "shot_08",
+      "raw_sec": 4.224,
+      "rms": 0.0676
+    },
+    {
+      "shot": "shot_09",
+      "raw_sec": 13.76,
+      "rms": 0.0983
+    },
+    {
+      "shot": "shot_10",
+      "raw_sec": 15.984,
+      "rms": 0.0848
+    }
+  ],
+  "exports": [
+    {
+      "file": "film_vertical.mp4",
+      "size": [
+        720,
+        1280
+      ],
+      "duration_sec": 90.0,
+      "integrated_lufs": -16.24,
+      "true_peak_dbtp": -1.44
+    },
+    {
+      "file": "film_horizontal.mp4",
+      "size": [
+        1280,
+        720
+      ],
+      "duration_sec": 90.0,
+      "integrated_lufs": -16.24,
+      "true_peak_dbtp": -1.44
+    }
+  ],
+  "subtitle_cues": 22
+}

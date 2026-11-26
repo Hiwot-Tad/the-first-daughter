@@ -1,0 +1,23 @@
+{
+  "baseline_bundled": 10,
+  "unchanged_cache_hits": 10,
+  "edit_cache_hits": 9,
+  "original_restored_from_bundle": true,
+  "model_call": {
+    "ts": "2026-11-26T14:40:45.938693+00:00",
+    "stage": "narration",
+    "model": "facebook/mms-tts-amh",
+    "parameters": {
+      "shot": "shot_08",
+      "chars": 13,
+      "device": "cpu"
+    },
+    "seed": 108,
+    "latency_ms": 45355.016999994405,
+    "cost_usd": 0.0,
+    "status": "ok",
+    "input_ref": null,
+    "output_ref": "outputs/narration/shot_08.wav",
+    "error": null
+  }
+}
